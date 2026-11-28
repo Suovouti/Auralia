@@ -42,6 +42,12 @@ body {
     font-size: 14px;
 }
 
+.nav-links a.active {
+    font-weight: bold;
+    border-bottom: 2px solid #243A32;
+    padding-bottom: 5px;
+}
+
 /* HERO */
 
 .hero {
