@@ -91,6 +91,47 @@ body {
 .button:hover {
     background-color: #526B59;
 }
+/* DESTINATIONS SECTION */
+
+.destinations {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.destinations h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+    color: #243A32;
+}
+
+/* GRID CONTAINER */
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* DESTINATION CARDS */
+
+.grid-item {
+    background-color: #A7B9A5;
+    padding: 60px 20px;
+    border-radius: 15px;
+    color: #243A32;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+
+.grid-item:hover {
+    background-color: #243A32;
+    color: white;
+    transform: translateY(-5px);
+}
 
 /* FOOTER */
 
@@ -99,4 +140,21 @@ footer {
     text-align: center;
     background-color: #243A32;
     color: white;
+}
+
+
+/* TABLET */
+
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
 }
