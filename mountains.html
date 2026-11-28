@@ -38,36 +38,42 @@
 <section class="carousel-section">
     <h2>Explore Mountains</h2>
 
-    <div class="carousel-wrapper">
-
         <div class="carousel">
 
-        <div class="carousel-item" id="slide1">
+        <input type="radio" name="mountains" id="slide1" checked>
+        <input type="radio" name="mountains" id="slide2">
+        <input type="radio" name="mountains" id="slide3">
+        <input type="radio" name="mountains" id="slide4">
+
+        <div class="carousel-item">
             <img src="images/mountain2.jpg" alt="Summertime mountains">
-            <a href="#slide4" class="arrow arrow-left">❮</a>
-            <a href="#slide2" class="arrow arrow-right">❯</a>
+            <label for="slide4" class="arrow arrow-left">❮</label>
+            <label for="slide2" class="arrow arrow-right">❯</label>
         </div>
 
-        <div class="carousel-item" id="slide2">
+        <div class="carousel-item">
             <img src="images/mountain3.jpg" alt="Mountain climbing">
-            <a href="#slide1" class="arrow arrow-left">❮</a>
-            <a href="#slide3" class="arrow arrow-right">❯</a>
+            <label for="slide1" class="arrow arrow-left">❮</label>
+            <label for="slide3" class="arrow arrow-right">❯</label>
         </div>
 
-        <div class="carousel-item" id="slide3">
+        <div class="carousel-item">
             <img src="images/mountain4.jpg" alt="Mountain hiking">
-            <a href="#slide2" class="arrow arrow-left">❮</a>
-            <a href="#slide4" class="arrow arrow-right">❯</a>
+            <label for="slide2" class="arrow arrow-left">❮</label>
+            <label for="slide4" class="arrow arrow-right">❯</label>
         </div>
 
-        <div class="carousel-item" id="slide4">
+        <div class="carousel-item">
             <img src="images/Vuoristo.jpg" alt="City by mountains">
-            <a href="#slide3" class="arrow arrow-left">❮</a>
-            <a href="#slide1" class="arrow arrow-right">❯</a>
+            <label for="slide3" class="arrow arrow-left">❮</label>
+            <label for="slide1" class="arrow arrow-right">❯</label>
         </div>
-
+        <div class="carousel-dots">
+            <label for="slide1" class="dot"></label>
+            <label for="slide2" class="dot"></label>
+            <label for="slide3" class="dot"></label>
+            <label for="slide4" class="dot"></label>
         </div>
-
     </div>
 </section>
 
