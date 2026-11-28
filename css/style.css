@@ -218,6 +218,50 @@ body {
 .button:hover {
     background-color: #526B59;
 }
+
+/* DROPDOWN NAVIGATION */
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-btn {
+    background: none;
+    border: none;
+    color: #243A32;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 180px;
+    background-color: #F7F7F2;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 15px 20px;
+    text-decoration: none;
+    color: #243A32;
+}
+
+.dropdown-content a:hover {
+    background-color: #A7B9A5;
+}
+
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
+    display: block;
+}
+
 /* DESTINATIONS SECTION */
 
 .destinations {
