@@ -271,6 +271,48 @@ footer {
     color: white;
 }
 
+/* TWO COLUMN CONTENT */
+
+.content-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 30px;
+}
+
+.content-row {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    margin-bottom: 60px;
+}
+
+.content-row img {
+    width: 50%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.content-text {
+    flex: 1;
+}
+
+.content-text h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #243A32;
+}
+
+.content-text p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* REVERSE EVERY SECOND ROW */
+
+.content-row:nth-child(even) {
+    flex-direction: row-reverse;
+}
 
 /* TABLET */
 
