@@ -13,6 +13,14 @@ body {
     color: #243A32;
 }
 
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #F7F7F2;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
 /* NAVIGATION */
 
 .navbar {
