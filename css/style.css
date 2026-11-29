@@ -13,6 +13,8 @@ body {
     color: #243A32;
 }
 
+/* NAVIGATION */
+
 header {
     position: sticky;
     top: 0;
@@ -20,8 +22,6 @@ header {
     background-color: #F7F7F2;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
 }
-
-/* NAVIGATION */
 
 .navbar {
     display: flex;
@@ -42,18 +42,75 @@ header {
 .nav-links {
     display: flex;
     gap: 25px;
+    align-items: center;
 }
 
-.nav-links a {
+.nav-links a,
+.dropdown-btn {
+    padding: 8px 15px;
+    border-radius: 6px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-links a.active,
+.nav-links .dropdown-btn.active {
+    background-color: #243A32;
+    color: white;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 6px;
+    border-bottom: none;
+}
+
+.nav-links a:not(.active):hover,
+.dropdown-btn:not(.active):hover {
+    background-color: #A7B9A5;
+    padding: 8px 15px;
+    border-radius: 6px;
+    border-bottom: none;
+}
+
+/* DROPDOWN NAVIGATION */
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-btn {
+    background: none;
+    border: none;
+    color: #243A32;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 180px;
+    background-color: #F7F7F2;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 15px 20px;
     text-decoration: none;
     color: #243A32;
-    font-size: 14px;
 }
 
-.nav-links a.active {
-    font-weight: bold;
-    border-bottom: 2px solid #243A32;
-    padding-bottom: 5px;
+.dropdown-content a:hover {
+    background-color: #A7B9A5;
+}
+
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
+    display: block;
 }
 
 /* HERO */
@@ -227,48 +284,7 @@ header {
     background-color: #526B59;
 }
 
-/* DROPDOWN NAVIGATION */
 
-.dropdown {
-    position: relative;
-}
-
-.dropdown-btn {
-    background: none;
-    border: none;
-    color: #243A32;
-    font-family: inherit;
-    font-size: 14px;
-    cursor: pointer;
-}
-
-.dropdown-content {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    min-width: 180px;
-    background-color: #F7F7F2;
-    border-radius: 8px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
-    z-index: 100;
-}
-
-.dropdown-content a {
-    display: block;
-    padding: 15px 20px;
-    text-decoration: none;
-    color: #243A32;
-}
-
-.dropdown-content a:hover {
-    background-color: #A7B9A5;
-}
-
-.dropdown:hover .dropdown-content,
-.dropdown:focus-within .dropdown-content {
-    display: block;
-}
 
 /* DESTINATIONS SECTION */
 
