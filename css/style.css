@@ -46,6 +46,13 @@ header {
 }
 
 .nav-links a,
+.nav-links a:visited {
+    text-decoration: none;
+    color: #243A32;
+    font-size: 14px;
+}
+
+.nav-links a,
 .dropdown-btn {
     padding: 8px 15px;
     border-radius: 6px;
@@ -57,17 +64,11 @@ header {
     background-color: #243A32;
     color: white;
     font-weight: bold;
-    padding: 8px 15px;
-    border-radius: 6px;
-    border-bottom: none;
 }
 
 .nav-links a:not(.active):hover,
 .dropdown-btn:not(.active):hover {
     background-color: #A7B9A5;
-    padding: 8px 15px;
-    border-radius: 6px;
-    border-bottom: none;
 }
 
 /* DROPDOWN NAVIGATION */
@@ -104,13 +105,14 @@ header {
     color: #243A32;
 }
 
-.dropdown-content a:hover {
-    background-color: #A7B9A5;
-}
-
 .dropdown:hover .dropdown-content,
 .dropdown:focus-within .dropdown-content {
     display: block;
+}
+
+.dropdown:last-child .dropdown-content {
+    left: auto;
+    right: 0;
 }
 
 /* HERO */
@@ -284,8 +286,6 @@ header {
     background-color: #526B59;
 }
 
-
-
 /* DESTINATIONS SECTION */
 
 .destinations {
@@ -391,15 +391,90 @@ footer {
 /* TABLET */
 
 @media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .nav-links {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 25px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
     .grid-container {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    .content-row,
+    .content-row:nth-child(even) {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .content-row img {
+        width: 100%;
+        height: 250px;
+    }
+
+    .content-text {
+        width: 100%;
+    }
+
+    .carousel-item {
+        height: 300px;
     }
 }
 
 /* MOBILE */
 
 @media (max-width: 480px) {
+
     .grid-container {
         grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .carousel-item {
+        height: 230px;
+    }
+
+    .content-section {
+        padding: 40px 20px;
+    }
+
+    .content-text h2 {
+        font-size: 26px;
+    }
+
+    .content-text p {
+        font-size: 16px;
+    }
+
+    .intro-text {
+        font-size: 16px;
+        margin: 40px auto;
     }
 }
