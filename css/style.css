@@ -160,6 +160,160 @@ header {
     font-size: 18px;
 }
 
+.sections-intro {
+    max-width: 750px;
+    margin: 0 auto 40px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #526B59;
+    text-align: center;
+}
+
+.intro-label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #526B59;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* SEASON CARDS */
+
+.seasons-section {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.seasons-section h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.seasons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.season-card {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s;
+}
+
+.season-card:hover {
+    transform: translateY(-5px);
+}
+
+.season-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.season-info {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.season-months {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #526B59;
+    margin-bottom: 12px;
+}
+
+.season-info h3 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.season-info p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.season-activities {
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid #A7B9A5;
+}
+
+.season-activities p {
+    color: #526B59;
+    font-size: 14px;
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+/* GALLERY */
+
+.gallery-section {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.gallery-section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #243A32;
+}
+
+.gallery-intro {
+    max-width: 750px;
+    margin: 0 auto 40px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #526B59;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 220px;
+    gap: 15px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.gallery-large {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
 /* CAROUSEL */
 
 .carousel-section {
@@ -286,6 +440,25 @@ header {
     background-color: #526B59;
 }
 
+.button::after {
+    content: " →";
+    display: inline-block;
+    max-width: 0;
+    opacity: 0;
+    overflow: hidden;
+    vertical-align: bottom;
+    transform: translateX(-8px);
+    transition: all 0.3s ease;
+}
+
+.button:hover::after,
+.button:focus-visible::after {
+    max-width: 30px;
+    margin-left: 10px;
+    opacity: 1;
+    transform: translateX(0);
+}
+
 /* DESTINATIONS SECTION */
 
 .destinations {
@@ -364,8 +537,6 @@ header {
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
 }
 
-/* TRAIL IMAGES */
-
 .trail-card img {
     width: 100%;
     height: 230px;
@@ -424,6 +595,79 @@ header {
 .challenging {
     background-color: #F2DEDE;
     color: #963D3D;
+}
+
+/* MOUNTAIN ROWS */
+
+.mountain-section {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 80px 7%;
+}
+
+.mountain-intro {
+    max-width: 850px;
+    margin: 0 auto 70px;
+    text-align: center;
+}
+
+.mountain-intro h2 {
+    font-size: 38px;
+    margin: 15px 0 25px;
+}
+
+.mountain-intro p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.section-label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #526B59;
+    margin-bottom: 15px;
+}
+
+.mountain-row {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 50px 0;
+    border-top: 1px solid #A7B9A5;
+}
+
+.mountain-row img {
+    width: 40%;
+    height: 550px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.mountain-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.mountain-text h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.mountain-text p {
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.mountain-text .button {
+    margin-top: 10px;
+}
+
+.mountain-row:nth-of-type(even) {
+    flex-direction: row-reverse;
 }
 
 /* HOVER EFFECT */
