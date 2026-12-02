@@ -566,6 +566,12 @@ header {
     margin-bottom: 15px;
 }
 
+.trails-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
 .trails-intro {
     text-align: center;
     font-size: 18px;
@@ -719,6 +725,314 @@ header {
 
 .mountain-row:nth-of-type(even) {
     flex-direction: row-reverse;
+}
+
+/* TOURS SECTION */
+
+.tours-section {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.tours-section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.tours-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.tour-card {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tour-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.tour-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.tour-info {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.tour-category {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #526B59;
+    margin-bottom: 12px;
+}
+
+.tour-info h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.tour-info p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+
+.tour-details {
+    margin-top: auto;
+    padding: 15px 0;
+    border-top: 1px solid #DDE5DA;
+    border-bottom: 1px solid #DDE5DA;
+}
+
+.tour-details p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 6px;
+}
+
+.tour-details p:last-child {
+    margin-bottom: 0;
+}
+
+.tour-price {
+    padding: 20px 0;
+    font-size: 14px;
+    color: #526B59;
+}
+
+.tour-price span {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.tour-price strong {
+    font-size: 30px;
+    color: #243A32;
+}
+
+.tour-button {
+    width: 100%;
+    text-align: center;
+    margin-top: 5px;
+}
+
+/* FAQ SECTION */
+
+.faq-section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.faq-section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.faq-container {
+    margin-top: 40px;
+    text-align: left;
+}
+
+/* FAQ ITEMS */
+
+.faq-item {
+    background-color: white;
+    border: 1px solid #DDE5DA;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+/* FAQ QUESTIONS */
+
+.faq-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 20px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+    transition: background-color 0.3s;
+}
+
+/* REMOVE DEFAULT MARKER */
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+/* PLUS ICON */
+
+.faq-item summary::after {
+    content: "+";
+    font-size: 25px;
+    font-weight: normal;
+    color: #526B59;
+    flex-shrink: 0;
+}
+
+/* OPEN QUESTION */
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+.faq-item summary:hover,
+.faq-item[open] summary {
+    background-color: #E4EBE0;
+}
+
+.faq-item summary:focus-visible {
+    outline: 2px solid #526B59;
+    outline-offset: -3px;
+}
+
+/* FAQ ANSWERS */
+
+.faq-item p {
+    padding: 20px 25px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #526B59;
+}
+
+.faq-item p a {
+    color: #243A32;
+    font-weight: bold;
+}
+
+/* LOCAL GUIDES SECTION */
+
+.guides-section {
+    background-color: #E4EBE0;
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.guides-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.guides-section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.guides-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px;
+    margin-top: 45px;
+}
+
+.guide-card {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.guide-card img {
+    width: 180px;
+    height: 180px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    margin-bottom: 25px;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.guide-card img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.guide-card h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.guide-role {
+    display: block;
+    color: #526B59;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.guide-card p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.guide-languages {
+    width: 100%;
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid #A7B9A5;
+    color: #526B59;
+    font-size: 13px;
+}
+
+/* GUIDED TOURS CALL TO ACTION */
+
+.tours-cta {
+    background-color: #A7B9A5;
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.tours-cta .intro-label {
+    color: #243A32;
+}
+
+.tours-cta h2 {
+    font-size: 36px;
+    color: #243A32;
+    margin-bottom: 20px;
+}
+
+.tours-cta p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #243A32;
+}
+
+.tours-cta .button {
+    margin-top: 10px;
 }
 
 /* HOVER EFFECT */
@@ -1232,6 +1546,20 @@ footer {
     font-size: 38px;
 }
 
+.trails-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+
+}
+
+.tours-cta {
+    padding: 50px 25px;
+}
+
+.tours-cta h2 {
+    font-size: 30px;
+}
+
 }
 
 /* MOBILE */
@@ -1317,5 +1645,24 @@ footer {
     font-size: 23px;
 }
 
+.trails-grid {
+    grid-template-columns: 1fr;
 }
 
+.tours-cta {
+        padding: 40px 20px;
+    }
+
+    .tours-cta h2 {
+        font-size: 26px;
+    }
+
+    .tours-cta p {
+        font-size: 16px;
+    }
+
+    .tours-cta .button {
+        width: 100%;
+    }
+
+}
